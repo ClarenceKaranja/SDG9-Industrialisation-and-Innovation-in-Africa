@@ -1,0 +1,20 @@
+{
+  "first": 2000,
+  "year": 2024,
+  "last": 2025,
+  "africa": 9.4,
+  "africa_2000": 13.7,
+  "world": 15.1,
+  "kenya": 7,
+  "kenya_2000": 10,
+  "countries": 155,
+  "fell": 115,
+  "africa_countries": 33,
+  "africa_fell": 22,
+  "net_first": 2005,
+  "net_then": 2,
+  "net": 38,
+  "research_n": 26,
+  "top": "Kenya",
+  "top_value": 0.84
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDG 9: Is Africa building its economy on factories?</title>
+<meta name="description" content="Manufacturing, internet use and research spending by country, with World Bank data.">
+<meta name="theme-color" content="#0e0b16">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="goal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<header class="wrap">
+  <h1 style="max-width:22ch">Is Africa building its economy on factories?</h1>
+  <p class="finding">Not so far. <b>Manufacturing made up 9.4% of Sub-Saharan Africa's economy in 2025, down from 13.7% in 2000</b>. Between 2005 and 2025, people online rose from 2 to 38 of every 100.</p>
+  <p class="goal">Sustainable Development Goal 9, Industry, Innovation and Infrastructure. By Clarence Karanja.</p>
+  <noscript><p class="note">The charts need JavaScript. The same figures are in the results folder of this project.</p></noscript>
+</header>
+
+<section class="wrap" aria-labelledby="h-guess">
+  <div class="panel guess">
+    <div>
+      <h2 id="h-guess">Guess first</h2>
+      <p class="ask"><label for="guess">Of every $100 that Kenya's economy made in 2025, how many dollars came from manufacturing?</label></p>
+      <input type="range" id="guess" min="0" max="100" step="1" value="25">
+      <div class="field"><output id="guess-out" for="guess">25 of 100</output><button type="button" class="main" id="check">Check my guess</button></div>
+    </div>
+    <div>
+      <div class="marks" id="plot"></div>
+      <p class="answer" id="answer" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-pair">
+  <h2 id="h-pair">Factories and the internet, side by side</h2>
+  <p class="lead">Choose any two places to compare.</p>
+  <div class="panel">
+    <div class="pickers">
+      <div class="field"><label for="first">First place</label><select id="first"></select></div>
+      <div class="field"><label for="second">Second place</label><select id="second"></select></div>
+    </div>
+    <p class="says" id="says" aria-live="polite"></p>
+    <div class="two">
+      <div><h3>Manufacturing, share of the economy</h3><div id="made"></div></div>
+      <div><h3>People who use the internet</h3><div id="net"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-map">
+  <h2 id="h-map">Where manufacturing grew or shrank</h2>
+  <p class="lead">Manufacturing became a smaller share of the economy in 115 of 155 countries between 2000 and 2024. In Sub-Saharan Africa it was 22 of 33.</p>
+  <div class="panel">
+    <div class="field pick"><label for="country">Country</label><select id="country"></select></div>
+    <div id="scatter"></div>
+    <p class="note">Countries below the dashed line had a smaller share in 2024 than in 2000.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-research">
+  <h2 id="h-research">Spending on research</h2>
+  <p class="lead">Of 26 countries in Sub-Saharan Africa with a figure since 2015, Kenya spent the most, at 0.84% of its economy.</p>
+  <div class="panel">
+    <div class="columns" id="research"></div>
+    <p class="note">Spending on research and development, % of the economy. Latest figure since 2015, with its year.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-src">
+  <h2 id="h-src">Sources and limits</h2>
+  <div class="src">
+    <ul>
+      <li>World Bank, World Development Indicators: manufacturing, share of GDP (NV.IND.MANF.ZS), from national accounts; people using the internet (IT.NET.USER.ZS), from the International Telecommunication Union; and research and development spending, share of GDP (GB.XPD.RSDV.GD.ZS), from the UNESCO Institute for Statistics.</li>
+      <li id="dates"></li>
+      <li>Licence: CC BY 4.0.</li>
+    </ul>
+    <ul>
+      <li>A smaller share does not mean factories make less. Other parts of the economy, such as services, may simply have grown faster.</li>
+      <li>Countries sometimes change how they measure their economy, and the share can jump from one year to the next as a result.</li>
+      <li>Small workshops and informal businesses are hard to count and may be missing.</li>
+      <li>Research figures are for different years, and many countries have none. The regional totals in the source file are faulty, so this page does not use them.</li>
+      <li>More people online does not show that the internet replaced factories. There is no forecast here.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Data: World Bank, International Telecommunication Union and UNESCO Institute for Statistics, through the World Bank. Method, code and full tables: <a href="https://github.com/ClarenceKaranja/SDG9-Industrialisation-and-Innovation-in-Africa">project repository</a>.</div></footer>
+<script src="kit.js"></script>
+<script src="data.js"></script>
+<script src="goal.js"></script>
+</body>
+</html>

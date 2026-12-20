@@ -1,0 +1,156 @@
+code,country,region,then,now,change
+ALB,Albania,ECS,4.9,7.0,2.1
+AND,Andorra,ECS,3.8,3.1,-0.7
+ARE,United Arab Emirates,MEA,13.0,9.4,-3.7
+ARG,Argentina,LCN,16.5,15.1,-1.4
+ATG,Antigua and Barbuda,LCN,1.6,2.5,0.9
+AUS,Australia,EAS,11.4,5.3,-6.1
+AUT,Austria,ECS,18.7,15.0,-3.7
+AZE,Azerbaijan,ECS,5.3,5.5,0.3
+BDI,Burundi,SSF,10.9,12.2,1.3
+BEL,Belgium,ECS,17.5,11.4,-6.1
+BEN,Benin,SSF,13.3,9.2,-4.1
+BFA,Burkina Faso,SSF,15.4,9.5,-5.9
+BGD,Bangladesh,SAS,14.0,21.9,7.9
+BHS,"Bahamas, The",LCN,2.9,1.8,-1.1
+BIH,Bosnia and Herzegovina,ECS,9.3,12.7,3.4
+BLR,Belarus,ECS,27.0,20.9,-6.2
+BLZ,Belize,LCN,10.4,6.6,-3.7
+BOL,Bolivia,LCN,13.2,13.1,-0.2
+BRA,Brazil,LCN,13.1,12.1,-1.0
+BRB,Barbados,LCN,7.7,4.9,-2.8
+BRN,Brunei Darussalam,EAS,2.5,10.7,8.2
+BTN,Bhutan,SAS,7.6,6.6,-1.0
+BWA,Botswana,SSF,5.6,5.6,-0.0
+CHE,Switzerland,ECS,17.7,19.1,1.3
+CHL,Chile,LCN,15.2,9.4,-5.8
+CIV,Côte d'Ivoire,SSF,11.2,12.9,1.8
+CMR,Cameroon,SSF,14.7,12.9,-1.9
+COD,"Congo, Dem. Rep.",SSF,9.9,8.7,-1.2
+COL,Colombia,LCN,13.9,10.2,-3.7
+CPV,Cabo Verde,SSF,9.3,5.2,-4.1
+CRI,Costa Rica,LCN,18.1,13.1,-5.0
+CUB,Cuba,LCN,16.4,10.7,-5.7
+CUW,Curaçao,LCN,7.7,2.9,-4.8
+CYP,Cyprus,ECS,8.1,4.6,-3.6
+CZE,Czechia,ECS,23.2,19.9,-3.4
+DEU,Germany,ECS,20.3,18.1,-2.2
+DMA,Dominica,LCN,6.9,4.7,-2.1
+DNK,Denmark,ECS,14.2,17.3,3.1
+DOM,Dominican Republic,LCN,21.0,12.5,-8.5
+DZA,Algeria,MEA,45.0,9.5,-35.5
+ECU,Ecuador,LCN,23.9,13.0,-10.9
+EGY,"Egypt, Arab Rep.",MEA,18.0,13.9,-4.1
+ESP,Spain,ECS,16.3,10.8,-5.5
+EST,Estonia,ECS,15.5,11.1,-4.3
+ETH,Ethiopia,SSF,5.6,4.4,-1.2
+FIN,Finland,ECS,24.2,14.2,-10.0
+FJI,Fiji,EAS,12.3,10.9,-1.4
+FRA,France,ECS,14.4,10.2,-4.2
+FRO,Faroe Islands,ECS,10.5,9.5,-1.1
+FSM,"Micronesia, Fed. Sts.",EAS,1.6,0.4,-1.1
+GAB,Gabon,SSF,3.7,17.2,13.5
+GBR,United Kingdom,ECS,13.3,7.8,-5.5
+GEO,Georgia,ECS,12.2,8.4,-3.8
+GHA,Ghana,SSF,9.0,10.6,1.6
+GIN,Guinea,SSF,2.6,9.6,7.0
+GMB,"Gambia, The",SSF,6.8,1.4,-5.4
+GNB,Guinea-Bissau,SSF,7.7,9.1,1.4
+GRC,Greece,ECS,9.9,9.1,-0.9
+GRD,Grenada,LCN,4.5,3.5,-1.0
+GTM,Guatemala,LCN,13.2,13.5,0.4
+GUY,Guyana,LCN,2.6,1.7,-0.9
+HKG,"Hong Kong SAR, China",EAS,4.6,0.9,-3.7
+HND,Honduras,LCN,20.5,14.9,-5.7
+HRV,Croatia,ECS,16.7,11.5,-5.2
+HTI,Haiti,LCN,13.0,20.8,7.8
+HUN,Hungary,ECS,19.1,15.9,-3.2
+IDN,Indonesia,EAS,22.7,19.0,-3.7
+IND,India,SAS,15.9,13.2,-2.8
+IRL,Ireland,ECS,23.1,29.2,6.1
+IRN,"Iran, Islamic Rep.",MEA,16.1,21.1,5.0
+IRQ,Iraq,MEA,1.1,4.5,3.3
+ISL,Iceland,ECS,11.4,8.8,-2.6
+ISR,Israel,MEA,16.6,11.2,-5.3
+ITA,Italy,ECS,17.7,15.0,-2.7
+JAM,Jamaica,LCN,9.3,7.7,-1.6
+JOR,Jordan,MEA,12.9,16.9,3.9
+JPN,Japan,EAS,22.2,18.8,-3.4
+KAZ,Kazakhstan,ECS,16.5,12.4,-4.1
+KEN,Kenya,SSF,10.3,7.3,-3.0
+KGZ,Kyrgyz Republic,ECS,18.1,12.7,-5.4
+KHM,Cambodia,EAS,15.8,27.8,12.0
+KIR,Kiribati,EAS,4.4,4.2,-0.3
+KNA,St. Kitts and Nevis,LCN,7.0,3.9,-3.1
+KOR,"Korea, Rep.",EAS,26.6,26.7,0.1
+KWT,Kuwait,MEA,6.9,8.0,1.0
+LAO,Lao PDR,EAS,8.7,9.1,0.3
+LKA,Sri Lanka,SAS,15.1,17.5,2.4
+LSO,Lesotho,SSF,13.6,12.1,-1.6
+LTU,Lithuania,ECS,17.0,13.4,-3.6
+LUX,Luxembourg,ECS,9.6,4.0,-5.7
+LVA,Latvia,ECS,14.0,10.1,-3.8
+MAC,"Macao SAR, China",EAS,7.4,0.6,-6.8
+MAR,Morocco,MEA,18.1,15.3,-2.8
+MDA,Moldova,ECS,14.0,7.6,-6.3
+MEX,Mexico,LCN,21.0,20.1,-0.9
+MHL,Marshall Islands,EAS,2.4,3.1,0.7
+MLI,Mali,SSF,6.3,7.3,0.9
+MLT,Malta,MEA,19.4,5.7,-13.8
+MNE,Montenegro,ECS,9.3,3.3,-5.9
+MNG,Mongolia,EAS,6.7,5.6,-1.1
+MOZ,Mozambique,SSF,14.0,6.6,-7.4
+MRT,Mauritania,SSF,9.9,6.2,-3.7
+MUS,Mauritius,SSF,19.5,10.1,-9.3
+MYS,Malaysia,EAS,30.9,22.5,-8.4
+NAM,Namibia,SSF,9.7,10.3,0.5
+NER,Niger,SSF,9.2,7.0,-2.3
+NGA,Nigeria,SSF,13.9,8.7,-5.3
+NIC,Nicaragua,LCN,12.5,13.4,0.9
+NLD,Netherlands,ECS,12.7,10.5,-2.2
+NOR,Norway,ECS,9.0,5.8,-3.3
+NPL,Nepal,SAS,8.8,5.0,-3.8
+OMN,Oman,MEA,6.2,10.0,3.8
+PAK,Pakistan,MEA,9.1,13.1,4.0
+PAN,Panama,LCN,9.9,4.9,-4.9
+PER,Peru,LCN,15.2,12.2,-3.0
+PHL,Philippines,EAS,25.3,15.7,-9.6
+PLW,Palau,EAS,2.7,1.2,-1.5
+PNG,Papua New Guinea,EAS,7.2,1.6,-5.5
+POL,Poland,ECS,15.9,15.4,-0.5
+PRI,Puerto Rico (US),LCN,39.7,44.1,4.5
+PRT,Portugal,ECS,15.0,11.6,-3.4
+PRY,Paraguay,LCN,15.7,19.2,3.5
+PSE,West Bank and Gaza,MEA,10.4,11.3,0.9
+QAT,Qatar,MEA,5.4,8.5,3.0
+ROU,Romania,ECS,19.8,13.8,-6.0
+RWA,Rwanda,SSF,9.6,8.1,-1.5
+SAU,Saudi Arabia,MEA,9.2,16.1,6.9
+SEN,Senegal,SSF,20.8,11.5,-9.3
+SGP,Singapore,EAS,25.9,16.3,-9.6
+SLE,Sierra Leone,SSF,3.3,7.0,3.6
+SLV,El Salvador,LCN,19.5,12.9,-6.6
+SRB,Serbia,ECS,28.1,12.7,-15.5
+SUR,Suriname,LCN,14.2,20.6,6.4
+SVK,Slovak Republic,ECS,19.6,16.3,-3.3
+SVN,Slovenia,ECS,21.7,19.3,-2.4
+SWE,Sweden,ECS,19.9,12.7,-7.2
+SWZ,Eswatini,SSF,34.0,28.3,-5.6
+SYC,Seychelles,SSF,18.1,5.1,-13.0
+TCA,Turks and Caicos Islands,LCN,3.4,0.4,-2.9
+TCD,Chad,SSF,8.6,7.7,-0.9
+THA,Thailand,EAS,28.4,24.2,-4.1
+TLS,Timor-Leste,EAS,2.5,1.9,-0.6
+TON,Tonga,EAS,8.9,4.5,-4.4
+TUN,Tunisia,MEA,16.3,14.6,-1.7
+TUR,Türkiye,ECS,18.7,16.9,-1.8
+UGA,Uganda,SSF,7.1,15.1,8.0
+UKR,Ukraine,ECS,17.4,8.4,-9.0
+URY,Uruguay,LCN,12.5,10.0,-2.5
+USA,United States,NAC,15.1,9.9,-5.2
+VCT,St. Vincent and the Grenadines,LCN,5.2,3.6,-1.7
+VUT,Vanuatu,EAS,4.5,4.0,-0.5
+WSM,Samoa,EAS,19.1,5.2,-13.9
+ZAF,South Africa,SSF,19.0,12.0,-7.0
+ZMB,Zambia,SSF,9.5,9.0,-0.4
+ZWE,Zimbabwe,SSF,13.4,15.6,2.2

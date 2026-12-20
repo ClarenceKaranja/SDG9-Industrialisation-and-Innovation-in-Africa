@@ -1,0 +1,29 @@
+[
+  {
+    "code": "NV.IND.MANF.ZS",
+    "file": "data/raw/NV.IND.MANF.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/NV.IND.MANF.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "a8ea16459ead8228f9c126b3889efbb7abbe1c685309faa623a1b0e5f44f6d78",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "IT.NET.USER.ZS",
+    "file": "data/raw/IT.NET.USER.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/IT.NET.USER.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "3032cd71d93de11778ed94063eca8a5fe76a9f3d13d8cee253f0907f9465c3e7",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "GB.XPD.RSDV.GD.ZS",
+    "file": "data/raw/GB.XPD.RSDV.GD.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/GB.XPD.RSDV.GD.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "35dfa6145eb4a1f375c7d6c5178b7c37b427be99ccd53b7ee8175cb3b4df3b76",
+    "licence": "CC BY 4.0"
+  }
+]
